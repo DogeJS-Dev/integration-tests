@@ -1,0 +1,51 @@
+{
+  "name": "@dogejs/integration",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Integration tests for DogeJS against a real Dogecoin Core node in regtest mode. Run by hand; not part of npm test. Not yet run against a real node.",
+  "keywords": [
+    "dogecoin",
+    "doge",
+    "regtest",
+    "integration-tests",
+    "dogecoin-core"
+  ],
+  "homepage": "https://dogejs.com/",
+  "bugs": {
+    "url": "https://github.com/DogeJS-Dev/integration-tests/issues",
+    "email": "hello@dogejs.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DogeJS-Dev/integration-tests.git"
+  },
+  "author": "DogeJS contributors <hello@dogejs.com> (https://dogejs.com/)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "regtest": "node scripts/regtest.mjs",
+    "list": "node scripts/regtest.mjs --list",
+    "self-test": "node scripts/regtest.mjs --self-test",
+    "check": "node --check scripts/regtest.mjs && node --check scripts/lib/util.mjs && node --check scripts/lib/rpc.mjs && node --check scripts/lib/context.mjs && node --check scripts/lib/checks.mjs && node --check scripts/lib/checks-tx.mjs && node --check scripts/lib/checks-backends.mjs && node --check scripts/lib/checks-cli.mjs && node --check scripts/lib/checks-node.mjs && node --check scripts/lib/fake-node.mjs && node --check scripts/lib/fake-chain.mjs && node --check scripts/lib/selftest.mjs",
+    "test": "npm run check && npm run self-test"
+  },
+  "dependencies": {
+    "@dogejs/backends": "github:DogeJS-Dev/backends#v0.3.0",
+    "@dogejs/cli": "github:DogeJS-Dev/cli#v0.3.1",
+    "@dogejs/core": "github:DogeJS-Dev/core#v0.4.1",
+    "@dogejs/node": "github:DogeJS-Dev/light-node#v0.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  },
+  "files": [
+    "scripts",
+    "docs/*.md",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

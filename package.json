@@ -30,7 +30,7 @@
     "test": "npm run check && npm run self-test"
   },
   "dependencies": {
-    "@dogejs/backends": "github:DogeJS-Dev/backends#v0.3.0",
+    "@dogejs/backends": "github:DogeJS-Dev/backends#v0.4.0",
     "@dogejs/cli": "github:DogeJS-Dev/cli#v0.3.1",
     "@dogejs/core": "github:DogeJS-Dev/core#v0.4.1",
     "@dogejs/node": "github:DogeJS-Dev/light-node#v0.2.1"
